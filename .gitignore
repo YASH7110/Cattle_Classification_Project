@@ -30,3 +30,4 @@ uploads/
 *.log
 .ipynb_checkpoints/
 .vscode/
+src/detail.txt
