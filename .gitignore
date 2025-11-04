@@ -1,0 +1,32 @@
+# Python / environments
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+
+# Datasets & outputs
+dataset/
+data/
+tmp_balanced/
+outputs/
+uploads/
+
+# Model / training files
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.weights
+
+# System files
+.DS_Store
+
+# IDE / logs
+*.log
+.ipynb_checkpoints/
+.vscode/
