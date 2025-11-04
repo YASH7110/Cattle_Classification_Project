@@ -52,7 +52,7 @@ The model uses MobileNetV3-Large-100 pretrained on ImageNet with a custom classi
 Linear → BatchNorm → ReLU → Dropout → Linear
 Optimizer: Adam, Loss: CrossEntropyLoss, Scheduler: ReduceLROnPlateau
 📊 Results
-Model Checkpoint: t.pth
+Model Checkpoint: bst.pth
 Backbone: MobileNetV3-Large-100
 Image Size: 224×224
 Batch Size: 16
@@ -74,3 +74,4 @@ India
 GitHub: https://github.com/YASH7110
 🪪 License
 This project is licensed under the MIT License — free for research and educational use.
+
